@@ -39,6 +39,50 @@
 			},
 			"report": null,
 			"note": "Recorded from the existing lock. This state was vendored before the synchronization history existed."
+		},
+		{
+			"id": "sync-eb55343ae3a4",
+			"kind": "sync",
+			"at": "2026-12-01T05:31:49.410Z",
+			"trigger": "schedule",
+			"status": "prepared",
+			"from": {
+				"commit": "ca782ed8b3c2c521cead8e1720d55c3a5dbf2347",
+				"version": "0.15.48",
+				"tree": "971573532de6714a4ddff8ec39b52d021ebf161a"
+			},
+			"to": {
+				"commit": "eb55343ae3a4756eb49fee9367d1e870992414b4",
+				"version": "0.15.50",
+				"tree": "ee608fe32cc8c846e6d265c54f0e214afeff5bfa"
+			},
+			"counts": {
+				"added": 88,
+				"modified": 10,
+				"deleted": 0,
+				"renamed": 0,
+				"mode-changed": 0
+			},
+			"adapter": {
+				"revisionBefore": 4,
+				"revisionAfter": 5,
+				"coreVersionsAfter": [
+					"0.15.50"
+				]
+			},
+			"impact": {
+				"affected": 4,
+				"needsManual": 0
+			},
+			"conflicts": [],
+			"migration": [
+				"adapter.json: coreVersions is now 0.15.50, revision 4 -> 5"
+			],
+			"validation": {
+				"passed": true,
+				"failed": []
+			},
+			"report": "docs/sync/reports/2026-12-01-0.15.50-eb55343ae3a4.md"
 		}
 	]
 }
