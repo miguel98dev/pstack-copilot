@@ -41,9 +41,9 @@
 			"note": "Recorded from the existing lock. This state was vendored before the synchronization history existed."
 		},
 		{
-			"id": "sync-4d5593ed7f5d",
+			"id": "sync-aa9d1dfec8a1",
 			"kind": "sync",
-			"at": "2026-11-30T05:26:20.087Z",
+			"at": "2026-12-04T05:24:40.579Z",
 			"trigger": "schedule",
 			"status": "prepared",
 			"from": {
@@ -52,13 +52,13 @@
 				"tree": "971573532de6714a4ddff8ec39b52d021ebf161a"
 			},
 			"to": {
-				"commit": "4d5593ed7f5d978ab643800443aad3d8c131d289",
-				"version": "0.15.49",
-				"tree": "e7c3c1d3bd62fd84ffa7ffdbe91fa0f4983425ac"
+				"commit": "aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb",
+				"version": "0.15.51",
+				"tree": "defc4895e1ba72b7192d051a9560ee9d0c6ad363"
 			},
 			"counts": {
-				"added": 88,
-				"modified": 10,
+				"added": 89,
+				"modified": 13,
 				"deleted": 0,
 				"renamed": 0,
 				"mode-changed": 0
@@ -67,22 +67,23 @@
 				"revisionBefore": 4,
 				"revisionAfter": 5,
 				"coreVersionsAfter": [
-					"0.15.49"
+					"0.15.51"
 				]
 			},
 			"impact": {
-				"affected": 4,
+				"affected": 8,
 				"needsManual": 0
 			},
 			"conflicts": [],
 			"migration": [
-				"adapter.json: coreVersions is now 0.15.49, revision 4 -> 5"
+				"features.json: added skill:no-prose as pending (new upstream skill)",
+				"adapter.json: coreVersions is now 0.15.51, revision 4 -> 5"
 			],
 			"validation": {
 				"passed": true,
 				"failed": []
 			},
-			"report": "docs/sync/reports/2026-11-30-0.15.49-4d5593ed7f5d.md"
+			"report": "docs/sync/reports/2026-12-04-0.15.51-aa9d1dfec8a1.md"
 		}
 	]
 }
