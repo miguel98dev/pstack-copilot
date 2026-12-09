@@ -433,6 +433,13 @@
 			"validation": "static"
 		},
 		{
+			"id": "skill:no-prose",
+			"kind": "skill",
+			"status": "pending",
+			"copilot": "New in upstream 0.15.51. Not reviewed for Copilot yet.",
+			"validation": "untested"
+		},
+		{
 			"id": "playbook:investigation",
 			"kind": "playbook",
 			"status": "native",
