@@ -41,9 +41,9 @@
 			"note": "Recorded from the existing lock. This state was vendored before the synchronization history existed."
 		},
 		{
-			"id": "sync-aa9d1dfec8a1",
+			"id": "sync-a0ddd1a6e4d5",
 			"kind": "sync",
-			"at": "2026-12-04T05:24:40.579Z",
+			"at": "2026-12-05T05:23:00.241Z",
 			"trigger": "schedule",
 			"status": "prepared",
 			"from": {
@@ -52,7 +52,7 @@
 				"tree": "971573532de6714a4ddff8ec39b52d021ebf161a"
 			},
 			"to": {
-				"commit": "aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb",
+				"commit": "a0ddd1a6e4d568ff68fd6a7c3612192808f19c8e",
 				"version": "0.15.51",
 				"tree": "defc4895e1ba72b7192d051a9560ee9d0c6ad363"
 			},
@@ -83,7 +83,7 @@
 				"passed": true,
 				"failed": []
 			},
-			"report": "docs/sync/reports/2026-12-04-0.15.51-aa9d1dfec8a1.md"
+			"report": "docs/sync/reports/2026-12-05-0.15.51-a0ddd1a6e4d5.md"
 		}
 	]
 }
