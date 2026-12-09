@@ -2,7 +2,7 @@
 
 Written by `pstack upstream sync`, newest first. Each entry lists what changed in `cursor/plugins/pstack` between two locked commits.
 
-## 0.15.50 (`ee0b0d82edfc`), synced 2026-12-03
+## 0.15.49 (`4d5593ed7f5d`), synced 2026-11-30
 
 From 0.15.48 (`ca782ed8b3c2`). 88 added, 10 modified, 0 deleted, 0 renamed, 0 mode changes.
 
