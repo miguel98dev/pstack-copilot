@@ -1,0 +1,1006 @@
+{
+	"status": "prepared",
+	"trigger": "schedule",
+	"from": {
+		"commit": "ca782ed8b3c2c521cead8e1720d55c3a5dbf2347",
+		"version": "0.15.48",
+		"tree": "971573532de6714a4ddff8ec39b52d021ebf161a"
+	},
+	"to": {
+		"commit": "ab87fbc2134ca71833bfb23e44ac4cb398960053",
+		"version": "0.15.51",
+		"tree": "defc4895e1ba72b7192d051a9560ee9d0c6ad363"
+	},
+	"counts": {
+		"added": 89,
+		"modified": 13,
+		"deleted": 0,
+		"renamed": 0,
+		"mode-changed": 0
+	},
+	"changes": [
+		{
+			"kind": "modified",
+			"path": ".cursor-plugin/plugin.json",
+			"oldMode": "644",
+			"newMode": "644"
+		},
+		{
+			"kind": "modified",
+			"path": "README.md",
+			"oldMode": "644",
+			"newMode": "644"
+		},
+		{
+			"kind": "modified",
+			"path": "docs/guide/06-verify-and-ship.md",
+			"oldMode": "644",
+			"newMode": "644"
+		},
+		{
+			"kind": "modified",
+			"path": "docs/guide/09-make-it-yours.md",
+			"oldMode": "644",
+			"newMode": "644"
+		},
+		{
+			"kind": "modified",
+			"path": "plugin.json",
+			"oldMode": "644",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/no-prose/SKILL.md",
+			"newMode": "644"
+		},
+		{
+			"kind": "modified",
+			"path": "skills/poteto-help/SKILL.md",
+			"oldMode": "644",
+			"newMode": "644"
+		},
+		{
+			"kind": "modified",
+			"path": "skills/poteto-help/references/recipes.md",
+			"oldMode": "644",
+			"newMode": "644"
+		},
+		{
+			"kind": "modified",
+			"path": "skills/poteto-mode/playbooks/eval.md",
+			"oldMode": "644",
+			"newMode": "644"
+		},
+		{
+			"kind": "modified",
+			"path": "skills/statechart/SKILL.md",
+			"oldMode": "644",
+			"newMode": "644"
+		},
+		{
+			"kind": "modified",
+			"path": "skills/statechart/references/render.md",
+			"oldMode": "644",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/lean/Extract.lean",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/lean/backends/lemma-chart.ts",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/lean/backends/mermaid.ts",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/lean/backends/proof-chart.ts",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/lean/backends/report.ts",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/lean/frontends/facts.ts",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/lean/frontends/view.ts",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/lean/ir.ts",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/lean/passes/attribute.ts",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/lean/passes/blocks.ts",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/lean/passes/budget.ts",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/lean/passes/check.ts",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/lean/passes/contract.ts",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/lean/passes/fold.ts",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/lean/passes/inline.ts",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/lean/passes/mark.ts",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/lean/passes/reduce.ts",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/lean/passes/trust.ts",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/lean/passes/view-lemmas.ts",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/lean/pipeline.ts",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/lean/run.ts",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/lean/toolchain.ts",
+			"newMode": "644"
+		},
+		{
+			"kind": "modified",
+			"path": "skills/statechart/scripts/statechart.ts",
+			"oldMode": "644",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-attribute.test.ts",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-cli.test.ts",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/BranchFold/BranchFold.lean",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/BranchFold/expected.exit",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/BranchFold/facts.json",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/BranchFold/lemmas.mmd",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/BranchFold/proof.mmd",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/BranchFold/report.md",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/Clean/Clean.lean",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/Clean/expected.exit",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/Clean/facts.json",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/Clean/lemmas.mmd",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/Clean/proof.mmd",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/Clean/report.md",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/CustomAxiom.lean",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/expected.exit",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/facts.json",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/lemmas.mmd",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/proof.mmd",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/report.md",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/EquationArms/EquationArms.lean",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/EquationArms/expected.exit",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/EquationArms/facts.json",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/EquationArms/lemmas.mmd",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/EquationArms/proof.mmd",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/EquationArms/report.md",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/ErrorTactic.lean",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/expected.exit",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/facts.json",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/lemmas.mmd",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/proof.mmd",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/report.md",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/InlineSubproof.lean",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/expected.exit",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/facts.json",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/lemmas.mmd",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/proof.mmd",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/report.md",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/Mutual/Mutual.lean",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/Mutual/expected.exit",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/Mutual/facts.json",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/Mutual/lemmas.mmd",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/Mutual/proof.mmd",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/Mutual/report.md",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/NativeDecide/NativeDecide.lean",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/NativeDecide/expected.exit",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/NativeDecide/facts.json",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/NativeDecide/lemmas.mmd",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/NativeDecide/proof.mmd",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/NativeDecide/report.md",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/TermMode/TermMode.lean",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/TermMode/expected.exit",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/TermMode/facts.json",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/TermMode/lemmas.mmd",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/TermMode/report.md",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/WithSorry/WithSorry.lean",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/WithSorry/expected.exit",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/WithSorry/facts.json",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/WithSorry/lemmas.mmd",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/WithSorry/proof.mmd",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-corpus/WithSorry/report.md",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-deps.test.ts",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-live.test.ts",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-render.test.ts",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-steps.test.ts",
+			"newMode": "644"
+		},
+		{
+			"kind": "added",
+			"path": "skills/statechart/scripts/test/lean-view.test.ts",
+			"newMode": "644"
+		},
+		{
+			"kind": "modified",
+			"path": "skills/statechart/scripts/test/pipeline.test.ts",
+			"oldMode": "644",
+			"newMode": "644"
+		},
+		{
+			"kind": "modified",
+			"path": "skills/statechart/scripts/worker.ts",
+			"oldMode": "644",
+			"newMode": "644"
+		}
+	],
+	"items": [
+		{
+			"kind": "playbook",
+			"name": "eval",
+			"change": "modified",
+			"files": [
+				"skills/poteto-mode/playbooks/eval.md"
+			]
+		},
+		{
+			"kind": "skill",
+			"name": "no-prose",
+			"change": "added",
+			"files": [
+				"skills/no-prose/SKILL.md"
+			]
+		},
+		{
+			"kind": "skill",
+			"name": "poteto-help",
+			"change": "modified",
+			"files": [
+				"skills/poteto-help/SKILL.md",
+				"skills/poteto-help/references/recipes.md"
+			]
+		},
+		{
+			"kind": "skill",
+			"name": "statechart",
+			"change": "modified",
+			"files": [
+				"skills/statechart/SKILL.md",
+				"skills/statechart/references/render.md",
+				"skills/statechart/scripts/lean/Extract.lean",
+				"skills/statechart/scripts/lean/backends/lemma-chart.ts",
+				"skills/statechart/scripts/lean/backends/mermaid.ts",
+				"skills/statechart/scripts/lean/backends/proof-chart.ts",
+				"skills/statechart/scripts/lean/backends/report.ts",
+				"skills/statechart/scripts/lean/frontends/facts.ts",
+				"skills/statechart/scripts/lean/frontends/view.ts",
+				"skills/statechart/scripts/lean/ir.ts",
+				"skills/statechart/scripts/lean/passes/attribute.ts",
+				"skills/statechart/scripts/lean/passes/blocks.ts",
+				"skills/statechart/scripts/lean/passes/budget.ts",
+				"skills/statechart/scripts/lean/passes/check.ts",
+				"skills/statechart/scripts/lean/passes/contract.ts",
+				"skills/statechart/scripts/lean/passes/fold.ts",
+				"skills/statechart/scripts/lean/passes/inline.ts",
+				"skills/statechart/scripts/lean/passes/mark.ts",
+				"skills/statechart/scripts/lean/passes/reduce.ts",
+				"skills/statechart/scripts/lean/passes/trust.ts",
+				"skills/statechart/scripts/lean/passes/view-lemmas.ts",
+				"skills/statechart/scripts/lean/pipeline.ts",
+				"skills/statechart/scripts/lean/run.ts",
+				"skills/statechart/scripts/lean/toolchain.ts",
+				"skills/statechart/scripts/statechart.ts",
+				"skills/statechart/scripts/test/lean-attribute.test.ts",
+				"skills/statechart/scripts/test/lean-cli.test.ts",
+				"skills/statechart/scripts/test/lean-corpus/BranchFold/BranchFold.lean",
+				"skills/statechart/scripts/test/lean-corpus/BranchFold/expected.exit",
+				"skills/statechart/scripts/test/lean-corpus/BranchFold/facts.json",
+				"skills/statechart/scripts/test/lean-corpus/BranchFold/lemmas.mmd",
+				"skills/statechart/scripts/test/lean-corpus/BranchFold/proof.mmd",
+				"skills/statechart/scripts/test/lean-corpus/BranchFold/report.md",
+				"skills/statechart/scripts/test/lean-corpus/Clean/Clean.lean",
+				"skills/statechart/scripts/test/lean-corpus/Clean/expected.exit",
+				"skills/statechart/scripts/test/lean-corpus/Clean/facts.json",
+				"skills/statechart/scripts/test/lean-corpus/Clean/lemmas.mmd",
+				"skills/statechart/scripts/test/lean-corpus/Clean/proof.mmd",
+				"skills/statechart/scripts/test/lean-corpus/Clean/report.md",
+				"skills/statechart/scripts/test/lean-corpus/CustomAxiom/CustomAxiom.lean",
+				"skills/statechart/scripts/test/lean-corpus/CustomAxiom/expected.exit",
+				"skills/statechart/scripts/test/lean-corpus/CustomAxiom/facts.json",
+				"skills/statechart/scripts/test/lean-corpus/CustomAxiom/lemmas.mmd",
+				"skills/statechart/scripts/test/lean-corpus/CustomAxiom/proof.mmd",
+				"skills/statechart/scripts/test/lean-corpus/CustomAxiom/report.md",
+				"skills/statechart/scripts/test/lean-corpus/EquationArms/EquationArms.lean",
+				"skills/statechart/scripts/test/lean-corpus/EquationArms/expected.exit",
+				"skills/statechart/scripts/test/lean-corpus/EquationArms/facts.json",
+				"skills/statechart/scripts/test/lean-corpus/EquationArms/lemmas.mmd",
+				"skills/statechart/scripts/test/lean-corpus/EquationArms/proof.mmd",
+				"skills/statechart/scripts/test/lean-corpus/EquationArms/report.md",
+				"skills/statechart/scripts/test/lean-corpus/ErrorTactic/ErrorTactic.lean",
+				"skills/statechart/scripts/test/lean-corpus/ErrorTactic/expected.exit",
+				"skills/statechart/scripts/test/lean-corpus/ErrorTactic/facts.json",
+				"skills/statechart/scripts/test/lean-corpus/ErrorTactic/lemmas.mmd",
+				"skills/statechart/scripts/test/lean-corpus/ErrorTactic/proof.mmd",
+				"skills/statechart/scripts/test/lean-corpus/ErrorTactic/report.md",
+				"skills/statechart/scripts/test/lean-corpus/InlineSubproof/InlineSubproof.lean",
+				"skills/statechart/scripts/test/lean-corpus/InlineSubproof/expected.exit",
+				"skills/statechart/scripts/test/lean-corpus/InlineSubproof/facts.json",
+				"skills/statechart/scripts/test/lean-corpus/InlineSubproof/lemmas.mmd",
+				"skills/statechart/scripts/test/lean-corpus/InlineSubproof/proof.mmd",
+				"skills/statechart/scripts/test/lean-corpus/InlineSubproof/report.md",
+				"skills/statechart/scripts/test/lean-corpus/Mutual/Mutual.lean",
+				"skills/statechart/scripts/test/lean-corpus/Mutual/expected.exit",
+				"skills/statechart/scripts/test/lean-corpus/Mutual/facts.json",
+				"skills/statechart/scripts/test/lean-corpus/Mutual/lemmas.mmd",
+				"skills/statechart/scripts/test/lean-corpus/Mutual/proof.mmd",
+				"skills/statechart/scripts/test/lean-corpus/Mutual/report.md",
+				"skills/statechart/scripts/test/lean-corpus/NativeDecide/NativeDecide.lean",
+				"skills/statechart/scripts/test/lean-corpus/NativeDecide/expected.exit",
+				"skills/statechart/scripts/test/lean-corpus/NativeDecide/facts.json",
+				"skills/statechart/scripts/test/lean-corpus/NativeDecide/lemmas.mmd",
+				"skills/statechart/scripts/test/lean-corpus/NativeDecide/proof.mmd",
+				"skills/statechart/scripts/test/lean-corpus/NativeDecide/report.md",
+				"skills/statechart/scripts/test/lean-corpus/TermMode/TermMode.lean",
+				"skills/statechart/scripts/test/lean-corpus/TermMode/expected.exit",
+				"skills/statechart/scripts/test/lean-corpus/TermMode/facts.json",
+				"skills/statechart/scripts/test/lean-corpus/TermMode/lemmas.mmd",
+				"skills/statechart/scripts/test/lean-corpus/TermMode/report.md",
+				"skills/statechart/scripts/test/lean-corpus/WithSorry/WithSorry.lean",
+				"skills/statechart/scripts/test/lean-corpus/WithSorry/expected.exit",
+				"skills/statechart/scripts/test/lean-corpus/WithSorry/facts.json",
+				"skills/statechart/scripts/test/lean-corpus/WithSorry/lemmas.mmd",
+				"skills/statechart/scripts/test/lean-corpus/WithSorry/proof.mmd",
+				"skills/statechart/scripts/test/lean-corpus/WithSorry/report.md",
+				"skills/statechart/scripts/test/lean-deps.test.ts",
+				"skills/statechart/scripts/test/lean-live.test.ts",
+				"skills/statechart/scripts/test/lean-render.test.ts",
+				"skills/statechart/scripts/test/lean-steps.test.ts",
+				"skills/statechart/scripts/test/lean-view.test.ts",
+				"skills/statechart/scripts/test/pipeline.test.ts",
+				"skills/statechart/scripts/worker.ts"
+			]
+		}
+	],
+	"vocabulary": {
+		"added": [],
+		"removed": [],
+		"modified": []
+	},
+	"impact": {
+		"affected": [
+			{
+				"action": "automatic",
+				"adaptation": "adapter line on skill:no-prose",
+				"because": "The unit now uses a Cursor name, so the build adds the adapter line.",
+				"upstream": []
+			},
+			{
+				"action": "review",
+				"adaptation": "features.json playbook:eval",
+				"because": "Upstream changed playbook eval, which has a Copilot adaptation (adapted). Check that \"Candidate transcripts read from ~/.copilot/session-state.\" still holds.",
+				"upstream": [
+					"skills/poteto-mode/playbooks/eval.md"
+				]
+			},
+			{
+				"action": "migrated",
+				"adaptation": "features.json skill:no-prose",
+				"because": "New upstream skill no-prose. The sync adds a pending entry for review.",
+				"upstream": [
+					"skills/no-prose/SKILL.md"
+				]
+			},
+			{
+				"action": "review",
+				"adaptation": "features.json skill:poteto-help",
+				"because": "Upstream changed skill poteto-help, which has a Copilot adaptation (adapted). Check that \"Slash skill; Cursor install, Custom Mode, and /loop answers come from the pstack\" still holds.",
+				"upstream": [
+					"skills/poteto-help/SKILL.md",
+					"skills/poteto-help/references/recipes.md"
+				]
+			},
+			{
+				"action": "review",
+				"adaptation": "skills/pstack-copilot/SKILL.md",
+				"because": "Playbooks name the Cursor tools, /loop, control skills, and Bugbot steps that the adapter's tables map. Changed upstream: skills/poteto-mode/playbooks/eval.md.",
+				"upstream": [
+					"skills/poteto-mode/playbooks/eval.md"
+				]
+			},
+			{
+				"action": "review",
+				"adaptation": "pstack-copilot/mappings/features.json",
+				"because": "Script behavior and runtime requirements are documented in the script features and the limitations. Changed upstream: skills/statechart/scripts/lean/Extract.lean, skills/statechart/scripts/lean/backends/lemma-chart.ts, skills/statechart/scripts/lean/backends/mermaid.ts, skills/statechart/scripts/lean/backends/proof-chart.ts, skills/statechart/scripts/lean/backends/report.ts, and 86 more.",
+				"upstream": [
+					"skills/statechart/scripts/lean/Extract.lean",
+					"skills/statechart/scripts/lean/backends/lemma-chart.ts",
+					"skills/statechart/scripts/lean/backends/mermaid.ts",
+					"skills/statechart/scripts/lean/backends/proof-chart.ts",
+					"skills/statechart/scripts/lean/backends/report.ts",
+					"skills/statechart/scripts/lean/frontends/facts.ts",
+					"skills/statechart/scripts/lean/frontends/view.ts",
+					"skills/statechart/scripts/lean/ir.ts",
+					"skills/statechart/scripts/lean/passes/attribute.ts",
+					"skills/statechart/scripts/lean/passes/blocks.ts",
+					"skills/statechart/scripts/lean/passes/budget.ts",
+					"skills/statechart/scripts/lean/passes/check.ts",
+					"skills/statechart/scripts/lean/passes/contract.ts",
+					"skills/statechart/scripts/lean/passes/fold.ts",
+					"skills/statechart/scripts/lean/passes/inline.ts",
+					"skills/statechart/scripts/lean/passes/mark.ts",
+					"skills/statechart/scripts/lean/passes/reduce.ts",
+					"skills/statechart/scripts/lean/passes/trust.ts",
+					"skills/statechart/scripts/lean/passes/view-lemmas.ts",
+					"skills/statechart/scripts/lean/pipeline.ts",
+					"skills/statechart/scripts/lean/run.ts",
+					"skills/statechart/scripts/lean/toolchain.ts",
+					"skills/statechart/scripts/statechart.ts",
+					"skills/statechart/scripts/test/lean-attribute.test.ts",
+					"skills/statechart/scripts/test/lean-cli.test.ts",
+					"skills/statechart/scripts/test/lean-corpus/BranchFold/BranchFold.lean",
+					"skills/statechart/scripts/test/lean-corpus/BranchFold/expected.exit",
+					"skills/statechart/scripts/test/lean-corpus/BranchFold/facts.json",
+					"skills/statechart/scripts/test/lean-corpus/BranchFold/lemmas.mmd",
+					"skills/statechart/scripts/test/lean-corpus/BranchFold/proof.mmd",
+					"skills/statechart/scripts/test/lean-corpus/BranchFold/report.md",
+					"skills/statechart/scripts/test/lean-corpus/Clean/Clean.lean",
+					"skills/statechart/scripts/test/lean-corpus/Clean/expected.exit",
+					"skills/statechart/scripts/test/lean-corpus/Clean/facts.json",
+					"skills/statechart/scripts/test/lean-corpus/Clean/lemmas.mmd",
+					"skills/statechart/scripts/test/lean-corpus/Clean/proof.mmd",
+					"skills/statechart/scripts/test/lean-corpus/Clean/report.md",
+					"skills/statechart/scripts/test/lean-corpus/CustomAxiom/CustomAxiom.lean",
+					"skills/statechart/scripts/test/lean-corpus/CustomAxiom/expected.exit",
+					"skills/statechart/scripts/test/lean-corpus/CustomAxiom/facts.json",
+					"skills/statechart/scripts/test/lean-corpus/CustomAxiom/lemmas.mmd",
+					"skills/statechart/scripts/test/lean-corpus/CustomAxiom/proof.mmd",
+					"skills/statechart/scripts/test/lean-corpus/CustomAxiom/report.md",
+					"skills/statechart/scripts/test/lean-corpus/EquationArms/EquationArms.lean",
+					"skills/statechart/scripts/test/lean-corpus/EquationArms/expected.exit",
+					"skills/statechart/scripts/test/lean-corpus/EquationArms/facts.json",
+					"skills/statechart/scripts/test/lean-corpus/EquationArms/lemmas.mmd",
+					"skills/statechart/scripts/test/lean-corpus/EquationArms/proof.mmd",
+					"skills/statechart/scripts/test/lean-corpus/EquationArms/report.md",
+					"skills/statechart/scripts/test/lean-corpus/ErrorTactic/ErrorTactic.lean",
+					"skills/statechart/scripts/test/lean-corpus/ErrorTactic/expected.exit",
+					"skills/statechart/scripts/test/lean-corpus/ErrorTactic/facts.json",
+					"skills/statechart/scripts/test/lean-corpus/ErrorTactic/lemmas.mmd",
+					"skills/statechart/scripts/test/lean-corpus/ErrorTactic/proof.mmd",
+					"skills/statechart/scripts/test/lean-corpus/ErrorTactic/report.md",
+					"skills/statechart/scripts/test/lean-corpus/InlineSubproof/InlineSubproof.lean",
+					"skills/statechart/scripts/test/lean-corpus/InlineSubproof/expected.exit",
+					"skills/statechart/scripts/test/lean-corpus/InlineSubproof/facts.json",
+					"skills/statechart/scripts/test/lean-corpus/InlineSubproof/lemmas.mmd",
+					"skills/statechart/scripts/test/lean-corpus/InlineSubproof/proof.mmd",
+					"skills/statechart/scripts/test/lean-corpus/InlineSubproof/report.md",
+					"skills/statechart/scripts/test/lean-corpus/Mutual/Mutual.lean",
+					"skills/statechart/scripts/test/lean-corpus/Mutual/expected.exit",
+					"skills/statechart/scripts/test/lean-corpus/Mutual/facts.json",
+					"skills/statechart/scripts/test/lean-corpus/Mutual/lemmas.mmd",
+					"skills/statechart/scripts/test/lean-corpus/Mutual/proof.mmd",
+					"skills/statechart/scripts/test/lean-corpus/Mutual/report.md",
+					"skills/statechart/scripts/test/lean-corpus/NativeDecide/NativeDecide.lean",
+					"skills/statechart/scripts/test/lean-corpus/NativeDecide/expected.exit",
+					"skills/statechart/scripts/test/lean-corpus/NativeDecide/facts.json",
+					"skills/statechart/scripts/test/lean-corpus/NativeDecide/lemmas.mmd",
+					"skills/statechart/scripts/test/lean-corpus/NativeDecide/proof.mmd",
+					"skills/statechart/scripts/test/lean-corpus/NativeDecide/report.md",
+					"skills/statechart/scripts/test/lean-corpus/TermMode/TermMode.lean",
+					"skills/statechart/scripts/test/lean-corpus/TermMode/expected.exit",
+					"skills/statechart/scripts/test/lean-corpus/TermMode/facts.json",
+					"skills/statechart/scripts/test/lean-corpus/TermMode/lemmas.mmd",
+					"skills/statechart/scripts/test/lean-corpus/TermMode/report.md",
+					"skills/statechart/scripts/test/lean-corpus/WithSorry/WithSorry.lean",
+					"skills/statechart/scripts/test/lean-corpus/WithSorry/expected.exit",
+					"skills/statechart/scripts/test/lean-corpus/WithSorry/facts.json",
+					"skills/statechart/scripts/test/lean-corpus/WithSorry/lemmas.mmd",
+					"skills/statechart/scripts/test/lean-corpus/WithSorry/proof.mmd",
+					"skills/statechart/scripts/test/lean-corpus/WithSorry/report.md",
+					"skills/statechart/scripts/test/lean-deps.test.ts",
+					"skills/statechart/scripts/test/lean-live.test.ts",
+					"skills/statechart/scripts/test/lean-render.test.ts",
+					"skills/statechart/scripts/test/lean-steps.test.ts",
+					"skills/statechart/scripts/test/lean-view.test.ts",
+					"skills/statechart/scripts/test/pipeline.test.ts",
+					"skills/statechart/scripts/worker.ts"
+				]
+			},
+			{
+				"action": "review",
+				"adaptation": "docs/limitations.md",
+				"because": "Script behavior and runtime requirements are documented in the script features and the limitations. Changed upstream: skills/statechart/scripts/lean/Extract.lean, skills/statechart/scripts/lean/backends/lemma-chart.ts, skills/statechart/scripts/lean/backends/mermaid.ts, skills/statechart/scripts/lean/backends/proof-chart.ts, skills/statechart/scripts/lean/backends/report.ts, and 86 more.",
+				"upstream": [
+					"skills/statechart/scripts/lean/Extract.lean",
+					"skills/statechart/scripts/lean/backends/lemma-chart.ts",
+					"skills/statechart/scripts/lean/backends/mermaid.ts",
+					"skills/statechart/scripts/lean/backends/proof-chart.ts",
+					"skills/statechart/scripts/lean/backends/report.ts",
+					"skills/statechart/scripts/lean/frontends/facts.ts",
+					"skills/statechart/scripts/lean/frontends/view.ts",
+					"skills/statechart/scripts/lean/ir.ts",
+					"skills/statechart/scripts/lean/passes/attribute.ts",
+					"skills/statechart/scripts/lean/passes/blocks.ts",
+					"skills/statechart/scripts/lean/passes/budget.ts",
+					"skills/statechart/scripts/lean/passes/check.ts",
+					"skills/statechart/scripts/lean/passes/contract.ts",
+					"skills/statechart/scripts/lean/passes/fold.ts",
+					"skills/statechart/scripts/lean/passes/inline.ts",
+					"skills/statechart/scripts/lean/passes/mark.ts",
+					"skills/statechart/scripts/lean/passes/reduce.ts",
+					"skills/statechart/scripts/lean/passes/trust.ts",
+					"skills/statechart/scripts/lean/passes/view-lemmas.ts",
+					"skills/statechart/scripts/lean/pipeline.ts",
+					"skills/statechart/scripts/lean/run.ts",
+					"skills/statechart/scripts/lean/toolchain.ts",
+					"skills/statechart/scripts/statechart.ts",
+					"skills/statechart/scripts/test/lean-attribute.test.ts",
+					"skills/statechart/scripts/test/lean-cli.test.ts",
+					"skills/statechart/scripts/test/lean-corpus/BranchFold/BranchFold.lean",
+					"skills/statechart/scripts/test/lean-corpus/BranchFold/expected.exit",
+					"skills/statechart/scripts/test/lean-corpus/BranchFold/facts.json",
+					"skills/statechart/scripts/test/lean-corpus/BranchFold/lemmas.mmd",
+					"skills/statechart/scripts/test/lean-corpus/BranchFold/proof.mmd",
+					"skills/statechart/scripts/test/lean-corpus/BranchFold/report.md",
+					"skills/statechart/scripts/test/lean-corpus/Clean/Clean.lean",
+					"skills/statechart/scripts/test/lean-corpus/Clean/expected.exit",
+					"skills/statechart/scripts/test/lean-corpus/Clean/facts.json",
+					"skills/statechart/scripts/test/lean-corpus/Clean/lemmas.mmd",
+					"skills/statechart/scripts/test/lean-corpus/Clean/proof.mmd",
+					"skills/statechart/scripts/test/lean-corpus/Clean/report.md",
+					"skills/statechart/scripts/test/lean-corpus/CustomAxiom/CustomAxiom.lean",
+					"skills/statechart/scripts/test/lean-corpus/CustomAxiom/expected.exit",
+					"skills/statechart/scripts/test/lean-corpus/CustomAxiom/facts.json",
+					"skills/statechart/scripts/test/lean-corpus/CustomAxiom/lemmas.mmd",
+					"skills/statechart/scripts/test/lean-corpus/CustomAxiom/proof.mmd",
+					"skills/statechart/scripts/test/lean-corpus/CustomAxiom/report.md",
+					"skills/statechart/scripts/test/lean-corpus/EquationArms/EquationArms.lean",
+					"skills/statechart/scripts/test/lean-corpus/EquationArms/expected.exit",
+					"skills/statechart/scripts/test/lean-corpus/EquationArms/facts.json",
+					"skills/statechart/scripts/test/lean-corpus/EquationArms/lemmas.mmd",
+					"skills/statechart/scripts/test/lean-corpus/EquationArms/proof.mmd",
+					"skills/statechart/scripts/test/lean-corpus/EquationArms/report.md",
+					"skills/statechart/scripts/test/lean-corpus/ErrorTactic/ErrorTactic.lean",
+					"skills/statechart/scripts/test/lean-corpus/ErrorTactic/expected.exit",
+					"skills/statechart/scripts/test/lean-corpus/ErrorTactic/facts.json",
+					"skills/statechart/scripts/test/lean-corpus/ErrorTactic/lemmas.mmd",
+					"skills/statechart/scripts/test/lean-corpus/ErrorTactic/proof.mmd",
+					"skills/statechart/scripts/test/lean-corpus/ErrorTactic/report.md",
+					"skills/statechart/scripts/test/lean-corpus/InlineSubproof/InlineSubproof.lean",
+					"skills/statechart/scripts/test/lean-corpus/InlineSubproof/expected.exit",
+					"skills/statechart/scripts/test/lean-corpus/InlineSubproof/facts.json",
+					"skills/statechart/scripts/test/lean-corpus/InlineSubproof/lemmas.mmd",
+					"skills/statechart/scripts/test/lean-corpus/InlineSubproof/proof.mmd",
+					"skills/statechart/scripts/test/lean-corpus/InlineSubproof/report.md",
+					"skills/statechart/scripts/test/lean-corpus/Mutual/Mutual.lean",
+					"skills/statechart/scripts/test/lean-corpus/Mutual/expected.exit",
+					"skills/statechart/scripts/test/lean-corpus/Mutual/facts.json",
+					"skills/statechart/scripts/test/lean-corpus/Mutual/lemmas.mmd",
+					"skills/statechart/scripts/test/lean-corpus/Mutual/proof.mmd",
+					"skills/statechart/scripts/test/lean-corpus/Mutual/report.md",
+					"skills/statechart/scripts/test/lean-corpus/NativeDecide/NativeDecide.lean",
+					"skills/statechart/scripts/test/lean-corpus/NativeDecide/expected.exit",
+					"skills/statechart/scripts/test/lean-corpus/NativeDecide/facts.json",
+					"skills/statechart/scripts/test/lean-corpus/NativeDecide/lemmas.mmd",
+					"skills/statechart/scripts/test/lean-corpus/NativeDecide/proof.mmd",
+					"skills/statechart/scripts/test/lean-corpus/NativeDecide/report.md",
+					"skills/statechart/scripts/test/lean-corpus/TermMode/TermMode.lean",
+					"skills/statechart/scripts/test/lean-corpus/TermMode/expected.exit",
+					"skills/statechart/scripts/test/lean-corpus/TermMode/facts.json",
+					"skills/statechart/scripts/test/lean-corpus/TermMode/lemmas.mmd",
+					"skills/statechart/scripts/test/lean-corpus/TermMode/report.md",
+					"skills/statechart/scripts/test/lean-corpus/WithSorry/WithSorry.lean",
+					"skills/statechart/scripts/test/lean-corpus/WithSorry/expected.exit",
+					"skills/statechart/scripts/test/lean-corpus/WithSorry/facts.json",
+					"skills/statechart/scripts/test/lean-corpus/WithSorry/lemmas.mmd",
+					"skills/statechart/scripts/test/lean-corpus/WithSorry/proof.mmd",
+					"skills/statechart/scripts/test/lean-corpus/WithSorry/report.md",
+					"skills/statechart/scripts/test/lean-deps.test.ts",
+					"skills/statechart/scripts/test/lean-live.test.ts",
+					"skills/statechart/scripts/test/lean-render.test.ts",
+					"skills/statechart/scripts/test/lean-steps.test.ts",
+					"skills/statechart/scripts/test/lean-view.test.ts",
+					"skills/statechart/scripts/test/pipeline.test.ts",
+					"skills/statechart/scripts/worker.ts"
+				]
+			},
+			{
+				"action": "automatic",
+				"adaptation": "3 relocated build paths",
+				"because": "Changed upstream files that the adapter relocates (docs, README, LICENSE). The build rewrites their links again.",
+				"upstream": [
+					"README.md",
+					"docs/guide/06-verify-and-ship.md",
+					"docs/guide/09-make-it-yours.md"
+				]
+			}
+		],
+		"unitTerms": [
+			{
+				"unit": "skill:no-prose",
+				"added": [
+					".cursor/rules/",
+					".cursor/skills/",
+					"Run another pstack skill"
+				],
+				"removed": []
+			}
+		],
+		"termsWithoutRow": [],
+		"wrappedGained": [
+			"skill:no-prose"
+		],
+		"wrappedLost": [],
+		"references": [],
+		"staleValidations": []
+	},
+	"conflicts": [],
+	"migration": {
+		"ops": [
+			"features.json: added skill:no-prose as pending (new upstream skill)",
+			"adapter.json: coreVersions is now 0.15.51, revision 4 -> 5"
+		],
+		"kept": []
+	},
+	"validation": [
+		{
+			"name": "core matches UPSTREAM.lock.json",
+			"passed": true,
+			"problems": []
+		},
+		{
+			"name": "build is core + declared transforms",
+			"passed": true,
+			"problems": []
+		},
+		{
+			"name": "build is deterministic",
+			"passed": true,
+			"problems": []
+		},
+		{
+			"name": "adapter maps every Cursor term in use",
+			"passed": true,
+			"problems": []
+		},
+		{
+			"name": "every upstream feature is traced",
+			"passed": true,
+			"problems": []
+		},
+		{
+			"name": "skills, agents, instructions follow Copilot schemas",
+			"passed": true,
+			"problems": []
+		},
+		{
+			"name": "relative links resolve inside the build",
+			"passed": true,
+			"problems": []
+		},
+		{
+			"name": "model defaults agree with the adapter skill",
+			"passed": true,
+			"problems": []
+		},
+		{
+			"name": "upstream tests: watch-pr (bun test)",
+			"passed": true,
+			"problems": []
+		},
+		{
+			"name": "upstream tests: statechart (node --test)",
+			"passed": true,
+			"problems": []
+		}
+	],
+	"failedChecks": []
+}
